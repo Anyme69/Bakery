@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt - Sabines Backwaren</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Kontakt</h1></header>
+  <nav class="tab-nav">
+    <a href="index.html" class="tab-button">Home</a>
+    <a href="shop.html" class="tab-button">Shop</a>
+    <a href="contact.html" class="tab-button active">Kontakt</a>
+    <a href="cart.html" class="tab-button">Warenkorb</a>
+  </nav>
+  <main>
+    <form id="contact-form">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">E-Mail</label>
+      <input type="email" id="email" name="email" required>
+      <label for="message">Nachricht</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+      <button type="submit">Absenden</button>
+    </form>
+    <p id="form-message" style="display:none; color:green;">Formular wurde gesendet!</p>
+    <script>
+      document.getElementById('contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('form-message').style.display = 'block';
+        this.reset();
+      });
+    </script>
+  </main>
+  <footer><p>&copy; 2025 Sabines Backwaren</p></footer>
+</body>
+</html>

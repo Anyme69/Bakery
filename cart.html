@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warenkorb - Sabines Backwaren</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cart.js" defer></script>
+</head>
+<body>
+  <header><h1>Warenkorb</h1></header>
+  <nav class="tab-nav">
+    <a href="index.html" class="tab-button">Home</a>
+    <a href="shop.html" class="tab-button">Shop</a>
+    <a href="contact.html" class="tab-button">Kontakt</a>
+    <a href="cart.html" class="tab-button active">Warenkorb</a>
+  </nav>
+  <main>
+    <h2>Ihre Auswahl</h2>
+    <ul id="cart-items"></ul>
+    <p id="cart-total"></p>
+    <h3>Zahlungsmethode</h3>
+    <button onclick="alert('Direktüberweisung gewählt')">Direktüberweisung</button>
+    <button onclick="alert('PayPal gewählt')">PayPal</button>
+  </main>
+  <footer><p>&copy; 2025 Sabines Backwaren</p></footer>
+</body>
+</html>
